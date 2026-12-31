@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171915"><title>Something Feels Like Home | Peace of Paper</title><link rel="stylesheet" href="tour.css?v=3"></head>
+<body><main id="game">
+<canvas id="world" aria-label="First-person view of the house"></canvas>
+<div id="vignette"></div><div id="blackout"></div>
+<header id="hud"><span class="mark">PEACE OF PAPER</span><div id="clock">MONDAY · 8:14 PM</div><button id="sound" aria-label="Toggle sound">Sound off</button><button id="menu" aria-label="Pause or menu">Ⅱ</button></header>
+<div id="location"></div><div id="markers"></div><div id="crosshair" aria-hidden="true"></div><div id="hint" aria-live="polite"></div><button id="interact" hidden></button>
+<div id="caption" aria-live="polite"></div><div id="direction"></div>
+<div id="stick" aria-label="Touch movement control"><div id="knob"></div></div><div id="touchlook">Drag to look</div>
+<div id="controls">Drag to look · Click the floor to walk · WASD or arrow keys · E to interact</div>
+<section id="start" class="overlay"><div class="start-content"><p class="eyebrow">Peace of Paper presents</p><h1>Something feels<br>like <em>home.</em></h1><p>You've finally moved into a place of your own.<br>There is nothing to worry about.</p><button id="enter" class="primary">Enter the house</button><p class="small">Explore at your own pace. Drag the view, click or tap the floor to walk, or use the movement controls. Look closely at familiar things.</p><p class="small">Fictional psychological horror · No jump scares · Optional ambient sound</p><a href="classic.html">Play the original narrative edition</a></div></section>
+<section id="pause" class="overlay hidden"><div class="dialog"><p class="eyebrow">Something feels like home</p><h2>Take a breath.</h2><button id="resume" class="primary">Continue exploring</button><button id="restart">Start again</button><a href="classic.html">Original narrative edition</a></div></section>
+<section id="ending" class="overlay hidden"><div class="dialog"><p class="eyebrow" id="ending-label">Ending</p><h2 id="ending-title"></h2><p id="ending-text"></p><button id="again" class="primary">Enter again</button><p class="small">An independent Peace of Paper prototype inspired by the themes of Worry Box, by Chris Panatier. Not affiliated with the author or publisher.</p></div></section>
+<section id="unsupported" class="overlay hidden"><div class="dialog"><h2>The 3D tour needs WebGL.</h2><p>Your browser doesn't currently support the graphics needed for this experience.</p><a href="classic.html">Play the original version instead</a></div></section>
+</main><script src="tour.js?v=3"></script></body></html>
